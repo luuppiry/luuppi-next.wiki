@@ -61,6 +61,6 @@ Heti kun napsautat "Save", tapahtuman pitäisi näkyä välittömästi verkkosiv
 
 ## Hyvä tietää / Suosituksia
 - **Lisää kuva aina, kun mahdollista:** Erityisesti suuremmissa tapahtumissa kuvan lisääminen antaa mukavan visuaalisen ilmeen.
-- **Varmista, että tapahtuman kuvaus on täydellinen:** Välttääksesi sekaannuksia ja mahdollisia ongelmia, on suositeltavaa olla luomatta tapahtumaa, ennen kuin sinulla on kunnollinen tapahtumakuvaus. Sellaisten paikkamerkkien kuin "TBA" (ilmoitetaan myöhemmin) käyttäminen pitkään voi vähentää tapahtuman näkyvyyttä, vaikeuttaa sen löytymistä ja johtaa vanhentuneisiin linkkiesikatseluihin välimuistin vuoksi.
+- **Tee tapahtumia vain kunnollisilla kuvauksilla:** Välttääksesi sekaannuksia ja mahdollisia ongelmia, on suositeltavaa olla luomatta tapahtumaa, ennen kuin sinulla on kunnollinen tapahtumakuvaus. Sellaisten paikkamerkkien kuin "TBA" (ilmoitetaan myöhemmin) käyttäminen pitkään voi vähentää tapahtuman näkyvyyttä, vaikeuttaa sen löytymistä ja johtaa vanhentuneisiin linkkiesikatseluihin välimuistin vuoksi.
 - **Pidä suomen- ja englanninkieliset tekstit synkronoituna:** Varmista aina, että tapahtumatietojen suomen- ja englanninkieliset versiot ovat yhtenäiset. Jos et ole varma englannin kielen taidoistasi, voit käyttää esimerkiksi ChatGPT:tä käännöksiin.
 - **Vältä tapahtumien poistamista, ellei se ole tarpeellista:** Poista tapahtumia vain, jos se on ehdottoman välttämätöntä.
