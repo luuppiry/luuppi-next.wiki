@@ -64,4 +64,5 @@ As soon as you click "Save," the event should be instantly visible on the websit
 - **Ensure the event description is complete:** To avoid confusion and potential issues, it's recommended not to create an event until you have a proper event description. Using placeholders like "TBA" for an extended period can reduce the event's visibility, make it harder to find, and result in outdated link previews due to caching.
 - **Keep Finnish and English texts in sync:** Always ensure that the Finnish and English versions of the event details are consistent. If you're not confident in your English writing, you can use tools like ChatGPT for translations.
 - **Avoid deleting events unless necessary:** Only delete events if it's absolutely required.
+- **Avoid unnecessary spaces in rich text:** When using a rich text editor, it is recommended to avoid using "empty lines." The idea is to use heading elements that automatically add space. A full empty line creates a rather large blank space in the text, which can look awkward. Always check the page layout after making edits.
 
