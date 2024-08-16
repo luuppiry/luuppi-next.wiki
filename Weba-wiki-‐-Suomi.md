@@ -65,3 +65,6 @@ Heti kun napsautat "Save", tapahtuman pitäisi näkyä välittömästi verkkosiv
 - **Pidä suomen- ja englanninkieliset tekstit synkronoituna:** Varmista aina, että tapahtumatietojen suomen- ja englanninkieliset versiot ovat yhtenäiset. Jos et ole varma englannin kielen taidoistasi, voit käyttää esimerkiksi ChatGPT:tä käännöksiin.
 - **Vältä tapahtumien poistamista, ellei se ole tarpeellista:** Poista tapahtumia vain, jos se on ehdottoman välttämätöntä.
 - **Älä käytä turhia välejä rich textissä:** Kun käytät niin sanottua "rich text"-editoria on suositeltavaa olla käyttämättä "tyhjiä rivejä". Ideana on käyttää "heading"-elementtejä jotka lisäävät jo itsessään tyhjää tilaa automaattisesti. Kokonainen tyhjä rivi luo melko ison tyhjän tilan tekstiin => näyttää tyhmältä. Tarkista aina muokkauksien jälkeen sivun ulkoasu.
+
+> [!TIP]
+> TUNI-tunnuksilla pystyy käyttämään ilmaiseksi [Microsoft-copilottia](https://copilot.microsoft.com/), jolla voi AI-generoida suhteellisen laadukkaita tapahtumakuvia (pohjautuu DALL-E). Hyvä "last resort" jos ei muuten tapahtumalle saa mitään kuvaa.
