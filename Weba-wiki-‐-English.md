@@ -66,3 +66,5 @@ As soon as you click "Save," the event should be instantly visible on the websit
 - **Avoid deleting events unless necessary:** Only delete events if it's absolutely required.
 - **Avoid unnecessary spaces in rich text:** When using a rich text editor, it is recommended to avoid using "empty lines." The idea is to use heading elements that automatically add space. A full empty line creates a rather large blank space in the text, which can look awkward. Always check the page layout after making edits.
 
+> [!TIP]
+> With TUNI credentials, you can access [Microsoft Copilot](https://copilot.microsoft.com/) for free, which allows you to AI-generate relatively high-quality event images (based on DALL-E). It’s a good "last resort" if you can’t find any other images for your event.
