@@ -68,3 +68,73 @@ Heti kun napsautat "Save", tapahtuman pitäisi näkyä välittömästi verkkosiv
 
 > [!TIP]
 > TUNI-tunnuksilla pystyy käyttämään ilmaiseksi [Microsoft-copilottia](https://copilot.microsoft.com/), jolla voi AI-generoida suhteellisen laadukkaita tapahtumakuvia (pohjautuu DALL-E). Hyvä "last resort" jos ei muuten tapahtumalle saa mitään kuvaa.
+
+Paranneltu ja selkeämpi versio ohjeesta:
+
+# Uutisten luominen
+
+## 1. Uuden uutisen luominen
+
+1. Kirjaudu sisään tiimisi käyttäjätunnuksilla sisällönhallintajärjestelmään osoitteessa: [https://cms.luuppi.fi/admin](https://cms.luuppi.fi/admin)
+2. Avaa **Content Manager** sivupalkista.
+3. Valitse **News**.
+4. Paina **Create new entry**.
+
+## 2. Kieliversiot
+
+- Uutinen täytyy lisätä sekä suomen- että englanninkieliseen versioon.
+- Vaihda kieliversiota oikean reunan **Locales**-valikosta.
+- Muista tallentaa muutokset ennen kuin siirryt toiseen kieliversioon.
+
+![](https://lh7-rt.googleusercontent.com/docsz/AD_4nXdYFhsR-zv6YK08MPK2fs6eq735LXdrA23YOv5aRfMCxHoXJX8Vq6DF9e6zgJKNoupTOwVX23DyfS6SzGWzM6nQTUa5PgVvRSi0EmciZXOMM_U9P-J28dJFx7eRKRBXHuICPfZedT6iPhl5DDmHNViwmthv?key=yqhlOM_cBjIti54cZunMmw)
+
+## 3. Sisällön lisääminen uutiseen
+
+1. **Otsikko**: Lisää uutisen otsikko kenttään **Title**.
+2. **Kirjoittajat**: Lisää kirjoittajien nimet (etu- ja sukunimi) kohtaan **authorName**.
+3. **Tittelit**: Kirjoittajien tittelit lisätään kohtaan **authorTitle** (esim. Koulutuspoliittinen vastaava).
+4. **Kirjoittajakuva**: Lisää kirjoittajakuva, jos haluat, kohtaan **authorImage**.
+5. **Kuvaus**: Lisää uutisen lyhyt kuvaus kohtaan **Description** (näkyy etusivulla otsikon alla).
+6. **Sisältö**: Uutisen varsinainen teksti, väliotsikot ja kuvat lisätään **Content**-kenttään.
+
+### Sisältövinkit:
+- Uutisen otsikkoa ei tarvitse lisätä sisällön alkuun. Älä käytä **Heading 1**-elementtiä.
+- Käytä väliotsikoita (esim. **Heading 2**, **Heading 3**) selkeyttämään tekstiä.
+- Lisää kuvat valitsemalla **Image** pudotusvalikosta ja lataa kuva **Add more assets** -valinnan kautta.
+- Linkit voit lisätä haluamaasi kohtaan tekstissä painamalla **linkki-kuvaketta**.
+- Content Manager asettaa automaattisesti tyhjät rivit elementtien väliin, joten älä lisää niitä käsin.
+
+![](https://lh7-rt.googleusercontent.com/docsz/AD_4nXfhGmVK08ts7H4TZTEz02a_aJ1fI0qzrIuu6flW8_usFHlY6CPSCrGoJQGJMhq73ablg6uDJ9sup6CrApOUscg4J0JcQ7umj13GHPgPGdgY_deGNELzDmS9amh_xasNxexh1XqzyOT-LucdWVZOvCch-b0?key=yqhlOM_cBjIti54cZunMmw)
+
+## 4. Bannerin ja kategorian lisääminen
+
+- **Banneri**: Lisää kansikuva kohtaan **Banner**. Kuvasuhde tulee olla 1080 x 600.
+- **Slug**: Luo URL-osoitteen loppu eli **slug**. Esimerkiksi: "kopo-kuulumiset". Englanninkieliselle versiolle lisää slugiin "-en" (esim. "kopo-kuulumiset-en").
+- **Kategoria**: Valitse kategoria, suomeksi esimerkiksi **Uutinen** ja englanniksi **News**.
+
+## 5. Hakukoneoptimointi (SEO) ja jaettavuus
+
+1. **SEO-tiedot**: Täytä **metaTitle** ja **metaDescription**, jotka näkyvät hakukoneiden tuloksissa ja jaettaessa uutinen somessa.
+2. **OpenGraph**- ja **Twitter-kuvat**: Lisää halutessasi kansikuva myös näihin kenttiin, jotta uutisen esikatselukuvaksi tulee banneri, kun uutinen jaetaan sosiaalisessa mediassa. Yleisesti hyvä käytäntö on aina täyttää nämä kentät ja käyttää samaa banner-kuvaa kuvana.
+
+![](https://lh7-rt.googleusercontent.com/docsz/AD_4nXeixLCVHHN_XT4qBe21M1CFRJ5SdoFnQhfvHjXMLjOHyxsE1ryZwSCtJGBLSZwUYPTxx_Mc6Sd4eCUVaO5UciHOn7I6eXiY5hs4rimGx_ySWoGHi0twANsctoNbV_5kkFdAYIUyWynaR1_VdioCuIo-N1ae?key=yqhlOM_cBjIti54cZunMmw)
+
+## 6. Uutisluonnoksen tallentaminen ja julkaiseminen
+
+1. Tallenna uutinen painamalla **Save**.
+2. Voit esikatsella uutista Luuppi-betassa: [https://beta.luuppi.fi/fi](https://beta.luuppi.fi/fi).
+3. Julkaise uutinen painamalla **Publish**. Muista julkaista molemmat kieliversiot!
+4. Voit myöhemmin tehdä muutoksia uutiseen, jotka tulevat näkyviin tallennuksen jälkeen.
+
+## 7. Mediakirjaston hyvä käyttö
+
+- Nimeä selkeästi kaikki mediakirjastoon lisätyt kuvat, esim. **Uutisen_nimi_banneri**.
+- Käytä kansioita järjestyksen ylläpitämiseksi. Luo uusi kansio **news**-kansion sisälle uutisen nimellä.
+
+## 8. Yleisimmät virheet
+
+- **"Drag"**-tekstit: Jos kopioit tekstiä, poista ylimääräiset "drag"-tekstit.
+- **Tyhjät rivit**: Content Manager lisää automaattisesti tyhjiä rivejä, joten poista turhat tyhjät rivit.
+- **Julkaisun tarkistus**: Varmista, että uutinen näkyy oikein Luupin sivuilla ja julkaisupäivä on oikea.
+
+Jos ongelmia ilmenee, ota yhteyttä web-tiimiin webmaster@luuppi.fi.
