@@ -68,3 +68,71 @@ As soon as you click "Save," the event should be instantly visible on the websit
 
 > [!TIP]
 > With TUNI credentials, you can access [Microsoft Copilot](https://copilot.microsoft.com/) for free, which allows you to AI-generate relatively high-quality event images (based on DALL-E). It’s a good "last resort" if you can’t find any other images for your event.
+
+# Creating News
+
+## 1. Creating a New News Post
+
+1. Log in to the content management system using your team credentials at: [https://cms.luuppi.fi/admin](https://cms.luuppi.fi/admin).
+2. Open **Content Manager** from the sidebar.
+3. Select **News**.
+4. Click **Create new entry**.
+
+## 2. Language Versions
+
+- The news post must be added in both Finnish and English.
+- Switch between languages using the **Locales** menu on the right-hand side.
+- Remember to save your changes before switching to another language version.
+
+![](https://lh7-rt.googleusercontent.com/docsz/AD_4nXdYFhsR-zv6YK08MPK2fs6eq735LXdrA23YOv5aRfMCxHoXJX8Vq6DF9e6zgJKNoupTOwVX23DyfS6SzGWzM6nQTUa5PgVvRSi0EmciZXOMM_U9P-J28dJFx7eRKRBXHuICPfZedT6iPhl5DDmHNViwmthv?key=yqhlOM_cBjIti54cZunMmw)
+
+## 3. Adding Content to the News Post
+
+1. **Title**: Add the news title in the **Title** field.
+2. **Authors**: Enter the authors' names (first and last name) in the **authorName** field.
+3. **Titles**: Add the authors' titles in the **authorTitle** field (e.g., Educational Policy Representative).
+4. **Author Image**: Optionally, add an author photo in the **authorImage** field.
+5. **Description**: Add a short description of the news post in the **Description** field (this appears on the front page under the title).
+6. **Content**: The main body of the news post, including subheadings and images, should be added to the **Content** field.
+
+### Content Tips:
+- Do not add the title to the beginning of the content. Avoid using the **Heading 1** element.
+- Use subheadings (e.g., **Heading 2**, **Heading 3**) to organize the text.
+- Add images by selecting **Image** from the dropdown menu and uploading the image via the **Add more assets** option.
+- You can add links in the text by clicking the **link icon**.
+- The Content Manager automatically adds spacing between elements, so do not add blank lines manually.
+
+![](https://lh7-rt.googleusercontent.com/docsz/AD_4nXfhGmVK08ts7H4TZTEz02a_aJ1fI0qzrIuu6flW8_usFHlY6CPSCrGoJQGJMhq73ablg6uDJ9sup6CrApOUscg4J0JcQ7umj13GHPgPGdgY_deGNELzDmS9amh_xasNxexh1XqzyOT-LucdWVZOvCch-b0?key=yqhlOM_cBjIti54cZunMmw)
+
+## 4. Adding a Banner and Category
+
+- **Banner**: Add a banner image in the **Banner** field. The image ratio should be 1080 x 600.
+- **Slug**: Create the URL ending, or **slug**. For example: "kopo-kuulumiset". For the English version, add "-en" to the slug (e.g., "kopo-kuulumiset-en").
+- **Category**: Select the category, for example, **Uutinen** in Finnish and **News** in English.
+
+## 5. SEO and Shareability
+
+1. **SEO Details**: Fill in the **metaTitle** and **metaDescription** fields, which appear in search engine results and when sharing the news post on social media.
+2. **OpenGraph** and **Twitter Images**: Optionally, add the banner image in these fields so it appears as the preview image when sharing the news post on social media. It is generally a good practice to fill in these fields and use the same banner image.
+
+![](https://lh7-rt.googleusercontent.com/docsz/AD_4nXeixLCVHHN_XT4qBe21M1CFRJ5SdoFnQhfvHjXMLjOHyxsE1ryZwSCtJGBLSZwUYPTxx_Mc6Sd4eCUVaO5UciHOn7I6eXiY5hs4rimGx_ySWoGHi0twANsctoNbV_5kkFdAYIUyWynaR1_VdioCuIo-N1ae?key=yqhlOM_cBjIti54cZunMmw)
+
+## 6. Saving and Publishing the Draft
+
+1. Save the news post by clicking **Save**.
+2. Preview the news on Luuppi Beta: [https://beta.luuppi.fi/fi](https://beta.luuppi.fi/fi).
+3. Publish the news by clicking **Publish**. Remember to publish both language versions!
+4. You can make edits to the post later, which will take effect after saving.
+
+## 7. Good Practices for Media Library Use
+
+- Clearly name all images added to the media library, e.g., **News_name_banner**.
+- Use folders to maintain organization. Create a new folder under the **news** folder with the name of the news post.
+
+## 8. Common Mistakes
+
+- **"Drag" texts**: If you copy text, remove any extra "drag" texts.
+- **Blank lines**: The Content Manager adds blank lines automatically, so remove any unnecessary blank lines.
+- **Publication Check**: Ensure the news post appears correctly on Luuppi’s website and that the publish date is correct.
+
+If any issues arise, contact the web team at webmaster@luuppi.fi.
