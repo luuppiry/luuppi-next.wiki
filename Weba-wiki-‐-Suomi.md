@@ -122,7 +122,7 @@ Paranneltu ja selkeämpi versio ohjeesta:
 ## 6. Uutisluonnoksen tallentaminen ja julkaiseminen
 
 1. Tallenna uutinen painamalla **Save**.
-2. Voit esikatsella uutista Luuppi-betassa: [https://beta.luuppi.fi/fi](https://beta.luuppi.fi/fi).
+2. Voit esikatsella uutista Luupin verkkosivuilla. Luonnokset ovat vain hatojen nähtävillä.
 3. Julkaise uutinen painamalla **Publish**. Muista julkaista molemmat kieliversiot!
 4. Voit myöhemmin tehdä muutoksia uutiseen, jotka tulevat näkyviin tallennuksen jälkeen.
 
