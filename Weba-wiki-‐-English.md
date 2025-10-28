@@ -120,7 +120,7 @@ As soon as you click "Save," the event should be instantly visible on the websit
 ## 6. Saving and Publishing the Draft
 
 1. Save the news post by clicking **Save**.
-2. Preview the news on Luuppi Beta: [https://beta.luuppi.fi/fi](https://beta.luuppi.fi/fi).
+2. You can preview the post on Luuppi's website. Drafts are only visible to board members.
 3. Publish the news by clicking **Publish**. Remember to publish both language versions!
 4. You can make edits to the post later, which will take effect after saving.
 
